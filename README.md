@@ -10,6 +10,7 @@ I work across three tracks:
 ## Selected projects
 - **[Freight Rate Prediction](https://github.com/AliTajikPrjacc/spotter-freight-rate-ml)** — HistGradientBoosting model with chronological validation; clean-October holdout MAE $56.56 / MAPE 2.51%, a 67% error reduction vs baseline; validated predictions for 12,000 loads.
 - **[TrekPal](https://github.com/AliTajikPrjacc/TrekPal)** — team-built travel ecosystem (Hashim and Ali): 4 React portals, Flutter app, Express/TypeScript API gateway, 20-model Prisma/PostgreSQL schema, Socket.io.
+- **[Secure Containerized Web App](https://github.com/AliTajikPrjacc/secure-containerized-web-app)** — hardened NGINX + Flask/Gunicorn + authenticated Redis stack: Docker secrets (fail-closed), network segmentation, cap_drop, resource limits, healthchecks, Docker Scout scans.
 - **[Real-Time Gesture Recognition](https://github.com/AliTajikPrjacc/RealTime-Gesture-Recognition-using-Mediapipe)** — MediaPipe fine-tuning for 21 gestures, 83% → 88% test accuracy, live webcam inference.
 - **[Phishing Website Detection](https://github.com/AliTajikPrjacc/Phishing-Website-Detection-by-Machine-Learning-Techniques)** — 17 URL features, six models compared, XGBoost best at 86.4% (adaptation of an open project, credited in the repo).
 - **[Malware Detection](https://github.com/AliTajikPrjacc/Malware-Detection-ML-DL)** — classical ML vs CNN/transfer learning vs LSTM/GRU on opcode sequences.
@@ -19,5 +20,6 @@ I work across three tracks:
 ## Contact
 - Email: aliktajik@gmail.com
 - LinkedIn: https://www.linkedin.com/in/ali-tajik-b6a3ba3aa
+- Live work: https://www.theparadigminstituteofficial.com/
 
 Open to junior full-stack, AI/ML and DevOps roles — remote worldwide, or onsite in Europe/Canada/USA with visa sponsorship.
