@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 340" role="img" aria-label="TrekPal Travel Ecosystem: 6 connected applications"><style>.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,Menlo,Consolas,monospace}@keyframes slide{from{transform:translateX(-18px);opacity:0}to{transform:none;opacity:1}}.in{animation:slide 1s ease both}</style>
+<rect width="590" height="340" rx="26" fill="#FFFFFF" stroke="#D8D2C4"/><rect x="0" y="0" width="14" height="340" fill="#0F766E"/>
+<g class="in"><text x="44" y="58" class="m" font-size="23" letter-spacing="3" fill="#B45309">02 / FULL-STACK</text>
+<text x="42" y="128" class="s" font-size="52" font-weight="800" fill="#101828">TrekPal</text>
+<text x="42" y="184" class="s" font-size="52" font-weight="800" fill="#101828">Travel Ecosystem</text>
+<text x="44" y="244" class="s" font-size="30" font-weight="750" fill="#0F766E">6 connected applications</text>
+<text x="44" y="288" class="s" font-size="24" fill="#52607A">Team project · Hashim and Ali</text>
+<text x="500" y="300" class="s" font-size="42" fill="#B45309">↗</text></g></svg>

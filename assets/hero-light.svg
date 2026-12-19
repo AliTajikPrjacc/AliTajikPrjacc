@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc"><title id="title">Ali Usman Tajik, software engineer</title><desc id="desc">Full-stack, AI ML and DevSecOps portfolio. Open to work.</desc>
+<style>.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}@keyframes draw{to{stroke-dashoffset:0}}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}.path{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3.2s ease forwards}.dot{animation:pulse 2.4s infinite}</style>
+<rect width="1200" height="430" rx="28" fill="#F7F3EA"/>
+<g stroke="#D8D2C4" opacity=".55"><path d="M80 0V430"/><path d="M160 0V430"/><path d="M240 0V430"/><path d="M320 0V430"/><path d="M400 0V430"/><path d="M480 0V430"/><path d="M560 0V430"/><path d="M640 0V430"/><path d="M720 0V430"/><path d="M800 0V430"/><path d="M880 0V430"/><path d="M960 0V430"/><path d="M1040 0V430"/><path d="M1120 0V430"/><path d="M0 70H1200"/><path d="M0 140H1200"/><path d="M0 210H1200"/><path d="M0 280H1200"/><path d="M0 350H1200"/><path d="M0 420H1200"/></g>
+<text x="64" y="72" class="m" font-size="25" letter-spacing="5" fill="#0F766E">ALI USMAN TAJIK / PORTFOLIO</text>
+<text x="60" y="168" class="s" font-size="82" font-weight="800" fill="#101828">I ship products.</text>
+<text x="60" y="252" class="s" font-size="82" font-weight="800" fill="#101828">I measure <tspan fill="#B45309">models.</tspan></text>
+<text x="60" y="336" class="s" font-size="82" font-weight="800" fill="#101828">I harden systems.</text>
+<g class="m" font-size="24" fill="#52607A"><text x="64" y="392">FULL-STACK</text><text x="300" y="392">AI / ML</text><text x="470" y="392">DEVSECOPS</text></g>
+<path class="path" d="M790 340 C880 250 900 300 970 205 S1090 110 1140 82" fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round"/>
+<g fill="#F7F3EA" stroke="#B45309" stroke-width="6"><circle cx="790" cy="340" r="15"/><circle cx="970" cy="205" r="15"/><circle cx="1140" cy="82" r="15"/></g>
+<circle class="dot" cx="1068" cy="356" r="11" fill="#0F766E"/><text x="1090" y="365" class="m" font-size="24" fill="#101828">OPEN TO WORK</text>
+</svg>
