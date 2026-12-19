@@ -6,8 +6,7 @@
   <img src="assets/hero-dark.svg" alt="Ali Usman Tajik — I ship products, measure models and harden systems. Full-stack, AI/ML and DevSecOps. Open to work." width="100%">
 </picture>
 
-**Software Engineer — junior full-stack · AI/ML · DevOps**  
-Remote worldwide, or onsite in Europe / Canada / USA with visa sponsorship.
+**Software Engineer — junior full-stack · AI/ML · DevOps**
 
 <a href="https://www.theparadigminstituteofficial.com/"><img src="https://img.shields.io/badge/LIVE%20WORK-Paradigm%20Institute-0F766E?style=for-the-badge" alt="Live work: The Paradigm Institute"></a>
 <a href="https://www.linkedin.com/in/ali-tajik-b6a3ba3aa"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Tajik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
@@ -159,6 +158,6 @@ BS Software Engineering, COMSATS University Islamabad (Abbottabad Campus), 2022�
 
 [aliktajik@gmail.com](mailto:aliktajik@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [Live work](https://www.theparadigminstituteofficial.com/)
 
-<sub>Open to junior full-stack, AI/ML and DevOps roles — remote worldwide, or onsite in Europe/Canada/USA with visa sponsorship.</sub>
+<sub>Open to junior full-stack, AI/ML and DevOps roles.</sub>
 
 </div>
