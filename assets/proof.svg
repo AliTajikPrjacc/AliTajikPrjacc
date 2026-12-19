@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Proof points: 67 percent error reduction, 12,000 validated predictions, 88 percent gesture accuracy, live production platform">
+  <defs><style>.n{font:800 42px 'Segoe UI',Arial,sans-serif;fill:#0f172a}.l{font:600 16px 'Segoe UI',Arial,sans-serif;fill:#64748b}.c{fill:#f8fafc;stroke:#e2e8f0}</style></defs>
+  <g>
+    <rect class="c" x="4" y="8" width="288" height="154" rx="18"/><rect x="4" y="8" width="288" height="7" rx="3" fill="#2dd4bf"/>
+    <text class="n" x="30" y="78">−67%</text><text class="l" x="30" y="108">freight prediction error</text><text class="l" x="30" y="132">MAE $56.56 · MAPE 2.51%</text>
+    <rect class="c" x="308" y="8" width="288" height="154" rx="18"/><rect x="308" y="8" width="288" height="7" rx="3" fill="#38bdf8"/>
+    <text class="n" x="334" y="78">12,000</text><text class="l" x="334" y="108">validated load predictions</text><text class="l" x="334" y="132">+ 31-day forward rate chart</text>
+    <rect class="c" x="612" y="8" width="288" height="154" rx="18"/><rect x="612" y="8" width="288" height="7" rx="3" fill="#f59e0b"/>
+    <text class="n" x="638" y="78">83→88%</text><text class="l" x="638" y="108">gesture test accuracy</text><text class="l" x="638" y="132">21 gestures · live webcam</text>
+    <rect class="c" x="916" y="8" width="280" height="154" rx="18"/><rect x="916" y="8" width="280" height="7" rx="3" fill="#a78bfa"/>
+    <text class="n" x="942" y="78">LIVE</text><text class="l" x="942" y="108">institute website + portal</text><text class="l" x="942" y="132">built, deployed, maintained</text>
+  </g>
+</svg>

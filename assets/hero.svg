@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Ali Usman Tajik — Software Engineer, AI/ML and DevSecOps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1120"/><stop offset=".55" stop-color="#0d1b2e"/><stop offset="1" stop-color="#102a2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+    <style>
+      .name{font:800 72px 'Segoe UI',Arial,sans-serif;fill:#f8fafc;letter-spacing:-1.5px}
+      .role{font:600 27px 'Segoe UI',Arial,sans-serif;fill:#cbd5e1}
+      .small{font:500 19px 'Segoe UI',Arial,sans-serif;fill:#94a3b8}
+      .tag{font:700 16px 'Segoe UI',Arial,sans-serif;fill:#0a1120}
+      .pulse{animation:p 3.2s ease-in-out infinite}.pulse2{animation:p 3.2s ease-in-out 1.1s infinite}.pulse3{animation:p 3.2s ease-in-out 2.1s infinite}
+      @keyframes p{0%,100%{opacity:.25}50%{opacity:1}}
+      .dash{stroke-dasharray:7 9;animation:d 14s linear infinite}@keyframes d{to{stroke-dashoffset:-320}}
+    </style>
+  </defs>
+  <rect width="1200" height="380" rx="26" fill="url(#bg)"/><rect width="1200" height="380" rx="26" fill="url(#grid)"/>
+  <circle cx="1045" cy="58" r="190" fill="#2dd4bf" opacity=".07"/><circle cx="1120" cy="330" r="150" fill="#f59e0b" opacity=".06"/>
+  <path class="dash" d="M760 292 C860 210 900 300 985 205 S1120 120 1165 150" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".75"/>
+  <g fill="#2dd4bf"><circle class="pulse" cx="760" cy="292" r="7"/><circle class="pulse2" cx="985" cy="205" r="7" fill="#38bdf8"/><circle class="pulse3" cx="1165" cy="150" r="7" fill="#f59e0b"/></g>
+  <g font-family="Consolas,monospace" font-size="15" fill="#64748b"><text x="770" y="322">ship()</text><text x="955" y="180">secure()</text><text x="1080" y="122">predict()</text></g>
+  <rect x="64" y="52" width="238" height="34" rx="17" fill="url(#accent)"/><text class="tag" x="83" y="75">● OPEN TO WORK</text>
+  <text class="name" x="60" y="165">Ali Usman Tajik</text>
+  <rect x="64" y="188" width="150" height="6" rx="3" fill="url(#accent)"/>
+  <text class="role" x="64" y="238">Software Engineer · AI/ML · DevSecOps</text>
+  <text class="small" x="64" y="278">I build live platforms, measured ML systems, and hardened infrastructure.</text>
+  <text class="small" x="64" y="322">Mardan, Pakistan  ·  BS Software Engineering, COMSATS ’26  ·  Remote worldwide</text>
+</svg>
