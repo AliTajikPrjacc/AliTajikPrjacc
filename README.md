@@ -1,14 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v4-hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/v4-hero-light.svg">
-  <img src="assets/v4-hero-light.svg" alt="Ali Usman Tajik — Software Engineer, Full-Stack, AI/ML and DevSecOps. I build the product, measure the model, and harden the system it runs on. Open to work, Mardan, Pakistan, COMSATS 2026." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v5-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v5-hero-light.svg">
+  <img src="assets/v5-hero-light.svg" alt="Ali Usman Tajik — Software Engineer, Full-Stack, AI/ML and DevSecOps. I build the product, measure the model, and harden the system it runs on. Open to work, Mardan, Pakistan, COMSATS 2026." width="100%">
 </picture>
 
 <div align="center">
 
-**[🌐 Live work — The Paradigm Institute](https://www.theparadigminstituteofficial.com/)** · **[💼 LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa)** · **[✉️ aliktajik@gmail.com](mailto:aliktajik@gmail.com)**
+**[Live work — The Paradigm Institute](https://www.theparadigminstituteofficial.com/)** · **[LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa)** · **[aliktajik@gmail.com](mailto:aliktajik@gmail.com)**
 
-[Experience](#-experience) · [All projects](#-all-projects) · [Toolbox](#-toolbox) · [Education](#-education) · [Contact](#-contact)
+[Experience](#experience) · [All projects](#all-projects) · [Toolbox](#toolbox) · [Education](#education) · [Contact](#contact)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 💼 Experience
+## Experience
 
 <table>
 <tr>
@@ -45,9 +45,9 @@ Linux administration, networking, Docker, Kubernetes, security hardening and Pro
 
 ---
 
-## 🚀 All projects
+## All projects
 
-### 🤖 AI / Machine Learning
+### AI / Machine Learning
 
 <table>
 <tr>
@@ -69,7 +69,7 @@ Accomplished a **67% reduction in prediction error** (clean-October holdout MAE 
 
 </details>
 
-### 🧑‍💻 Full-Stack & DevSecOps
+### Full-Stack & DevSecOps
 
 <table>
 <tr>
@@ -89,7 +89,7 @@ Accomplished a **67% reduction in prediction error** (clean-October holdout MAE 
 
 </details>
 
-### 👁️ Computer Vision
+### Computer Vision
 
 <table>
 <tr>
@@ -111,7 +111,7 @@ Accomplished a **67% reduction in prediction error** (clean-October holdout MAE 
 
 ---
 
-## 🧰 Toolbox
+## Toolbox
 
 <details open>
 <summary><b>Build — full-stack</b></summary>
@@ -144,7 +144,7 @@ CI runs on every project repository above.
 
 ---
 
-## 🎓 Education
+## Education
 
 **BS Software Engineering** — COMSATS University Islamabad, Abbottabad Campus · 2022–2026 · CGPA **3.21/4.00**
 
@@ -152,12 +152,12 @@ Beyond the classroom: Communication Day event organizing team (invited 50+ schoo
 
 ---
 
-## 📬 Contact
+## Contact
 
 <div align="center">
 
 **Open to junior full-stack, AI/ML and DevOps roles.**
 
-[🌐 Live work](https://www.theparadigminstituteofficial.com/) · [💼 LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [✉️ aliktajik@gmail.com](mailto:aliktajik@gmail.com) · Mardan, Pakistan
+[Live work](https://www.theparadigminstituteofficial.com/) · [LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [aliktajik@gmail.com](mailto:aliktajik@gmail.com) · Mardan, Pakistan
 
 </div>

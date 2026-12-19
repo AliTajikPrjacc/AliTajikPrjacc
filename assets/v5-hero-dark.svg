@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img">
+<title>Ali Usman Tajik, Software Engineer</title>
+<defs>
+<linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#0969da"/><stop offset=".5" stop-color="#2ea043"/><stop offset="1" stop-color="#bf3989"/>
+<animate attributeName="x1" values="-1;0" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="0;2" dur="6s" repeatCount="indefinite"/>
+</linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#21262d" stroke-width="1"/></pattern>
+<style>
+.fade{opacity:0;animation:rise .9s ease forwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.45s}.d3{animation-delay:.8s}.d4{animation-delay:1.15s}.d5{animation-delay:1.5s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.pulse{animation:pulse 1.8s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:1;r:6}50%{opacity:.35;r:9}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+</style>
+</defs>
+<rect width="1200" height="360" rx="20" fill="#0d1117"/>
+<rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+<g class="float"><circle cx="1045" cy="70" r="150" fill="#0969da" opacity="0.13"/><circle cx="1125" cy="305" r="110" fill="#2ea043" opacity="0.13"/><circle cx="915" cy="295" r="72" fill="#bf3989" opacity="0.11"/></g>
+<path d="M730 265 C830 135 930 315 1045 175 S1145 95 1180 80" fill="none" stroke="url(#flow)" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 9" opacity="0.85"><animate attributeName="stroke-dashoffset" from="76" to="0" dur="3.2s" repeatCount="indefinite"/></path>
+<path d="M705 300 C825 205 945 335 1065 225" fill="none" stroke="#2ea043" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.55"><animate attributeName="stroke-dashoffset" from="0" to="56" dur="4.5s" repeatCount="indefinite"/></path>
+<g fill="#0969da"><circle cx="790" cy="205" r="5"><animate attributeName="cy" values="205;188;205" dur="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;1;.5" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="925" cy="255" r="6" fill="#2ea043"><animate attributeName="cy" values="255;235;255" dur="4.1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;1;.5" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="1045" cy="175" r="7" fill="#bf3989"><animate attributeName="cy" values="175;158;175" dur="3.7s" repeatCount="indefinite"/></circle></g>
+<circle r="8" fill="#2ea043" stroke="#0d1117" stroke-width="3"><animateMotion dur="6s" repeatCount="indefinite" path="M730 265 C830 135 930 315 1045 175 S1145 95 1180 80"/></circle>
+<circle r="5" fill="#0969da"><animateMotion dur="6s" begin="-3s" repeatCount="indefinite" path="M730 265 C830 135 930 315 1045 175 S1145 95 1180 80"/></circle>
+<text class="fade d1" x="64" y="78" font-family="ui-monospace,Menlo,monospace" font-size="19" letter-spacing="5" fill="#2ea043">HELLO, I AM</text>
+<text class="fade d2" x="60" y="155" font-family="Helvetica,Arial,sans-serif" font-size="74" font-weight="800" fill="#e6edf3">Ali Usman Tajik</text>
+<rect class="fade d3" x="64" y="176" width="0" height="5" rx="2.5" fill="url(#flow)"><animate attributeName="width" from="0" to="430" dur="1.2s" begin="0.8s" fill="freeze"/></rect>
+<text class="fade d3" x="64" y="222" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#9aa7b4">Software Engineer — Full-Stack · AI/ML · DevSecOps</text>
+<text class="fade d4" x="64" y="262" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#9aa7b4">I build the product, measure the model, and harden the system it runs on.</text>
+<g class="fade d5" font-family="ui-monospace,Menlo,monospace" font-size="16"><rect x="64" y="290" width="310" height="36" rx="18" fill="none" stroke="#2a3340"/><circle class="pulse" cx="90" cy="308" r="6" fill="#2ea043"/><text x="108" y="314" fill="#e6edf3">OPEN TO WORK</text><text x="398" y="314" fill="#9aa7b4">Mardan, Pakistan · COMSATS ’26</text></g>
+</svg>
