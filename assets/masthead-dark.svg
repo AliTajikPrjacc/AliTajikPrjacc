@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="530" viewBox="0 0 840 530"><rect width="840" height="530" fill="#131211"/>
+<rect x="0" y="0" width="840" height="14" fill="#EDE8DC"/>
+<text x="36" y="58" font-family="'Courier New', Courier, monospace" font-size="21" letter-spacing="3" fill="#A39C8D">PORTFOLIO — ISSUE 03 / 2026</text>
+<text x="804" y="58" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="21" letter-spacing="3" fill="#A39C8D">MARDAN, PK</text>
+<line x1="36" y1="78" x2="804" y2="78" stroke="#3A372F" stroke-width="2"/>
+<text x="30" y="218" font-family="Helvetica, Arial, sans-serif" font-size="148" font-weight="800" letter-spacing="-6" fill="#EDE8DC">ALI</text>
+<text x="150" y="338" font-family="Helvetica, Arial, sans-serif" font-size="148" font-weight="800" letter-spacing="-6" fill="#EDE8DC">TAJIK</text>
+<rect x="618" y="112" width="54" height="54" fill="#FF4A3D"/>
+<text x="618" y="212" font-family="'Courier New', Courier, monospace" font-size="22" fill="#EDE8DC">FULL-STACK</text>
+<text x="618" y="248" font-family="'Courier New', Courier, monospace" font-size="22" fill="#EDE8DC">AI / ML</text>
+<text x="618" y="284" font-family="'Courier New', Courier, monospace" font-size="22" fill="#EDE8DC">DEVSECOPS</text>
+<line x1="36" y1="392" x2="804" y2="392" stroke="#EDE8DC" stroke-width="4"/>
+<text x="36" y="448" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#EDE8DC">I build the product, measure the model,</text>
+<text x="36" y="494" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#EDE8DC">and harden the system it runs on.</text>
+<text x="804" y="494" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="21" fill="#FF4A3D">EST. 2026</text></svg>

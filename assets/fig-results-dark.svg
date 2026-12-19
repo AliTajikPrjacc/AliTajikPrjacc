@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="380" viewBox="0 0 840 380"><rect width="840" height="380" fill="#131211"/>
+<text x="36" y="52" font-family="'Courier New', Courier, monospace" font-size="21" letter-spacing="3" fill="#FF4A3D">FIG. 02 — MEASURED RESULTS</text>
+<line x1="36" y1="74" x2="804" y2="74" stroke="#EDE8DC" stroke-width="3"/>
+<text x="36" y="128" font-family="'Courier New', Courier, monospace" font-size="23" fill="#A39C8D">GESTURE ACCURACY, 21 CLASSES</text>
+<line x1="36" y1="168" x2="700" y2="168" stroke="#3A372F" stroke-width="3"/>
+<line x1="587" y1="168" x2="620" y2="168" stroke="#FF4A3D" stroke-width="8"/>
+<circle cx="587" cy="168" r="11" fill="#131211" stroke="#EDE8DC" stroke-width="4"/>
+<circle cx="620" cy="168" r="11" fill="#FF4A3D"/>
+<text x="587" y="140" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#A39C8D">83%</text>
+<text x="638" y="180" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#EDE8DC">88%</text>
+<text x="36" y="248" font-family="'Courier New', Courier, monospace" font-size="23" fill="#A39C8D">PHISHING DETECTION, XGBOOST</text>
+<line x1="36" y1="288" x2="700" y2="288" stroke="#3A372F" stroke-width="3"/>
+<line x1="36" y1="288" x2="610" y2="288" stroke="#EDE8DC" stroke-width="8"/>
+<circle cx="610" cy="288" r="11" fill="#EDE8DC"/>
+<text x="628" y="300" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#EDE8DC">86.4%</text>
+<text x="36" y="348" font-family="'Courier New', Courier, monospace" font-size="20" fill="#A39C8D">HELD-OUT TEST SETS. NO DECORATIVE NUMBERS.</text></svg>
