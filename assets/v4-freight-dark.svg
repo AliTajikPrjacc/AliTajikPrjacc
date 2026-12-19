@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img">
+<rect width="600" height="300" rx="16" fill="#161b22" stroke="#2a3340"/>
+<rect width="600" height="8" rx="4" fill="#2ea043"/>
+<circle cx="540" cy="58" r="34" fill="#2ea043" opacity="0.14"/><text x="540" y="68" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#2ea043">01</text>
+<text x="32" y="58" font-family="ui-monospace,Menlo,monospace" font-size="15" letter-spacing="2" fill="#2ea043">AI / ML</text>
+<text x="32" y="98" font-family="Helvetica,Arial,sans-serif" font-size="29" font-weight="800" fill="#e6edf3">Freight Rate Prediction</text>
+<text x="32" y="130" font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#9aa7b4">Python · scikit-learn · Pandas</text>
+<line x1="32" y1="152" x2="568" y2="152" stroke="#2a3340"/>
+<text x="32" y="190" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#e6edf3">MAE $172.97 → $56.56  ·  −67% error</text>
+<text x="32" y="222" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#9aa7b4">MAPE 2.51% · 12,000 validated predictions</text>
+<text x="32" y="250" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#9aa7b4">Chronological holdout · HistGradientBoosting</text>
+<text x="32" y="282" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#2ea043">VIEW REPOSITORY →</text>
+</svg>

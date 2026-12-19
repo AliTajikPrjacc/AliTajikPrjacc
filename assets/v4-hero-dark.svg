@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img">
+<rect width="1200" height="340" rx="18" fill="#0d1117"/>
+<circle cx="1050" cy="60" r="150" fill="#0969da" opacity="0.12"/><circle cx="1120" cy="300" r="110" fill="#2ea043" opacity="0.12"/><circle cx="930" cy="290" r="70" fill="#bf3989" opacity="0.10"/>
+<path d="M760 250 C860 140 950 300 1060 170" fill="none" stroke="#0969da" stroke-width="3" stroke-dasharray="8 8" opacity="0.7"><animate attributeName="stroke-dashoffset" from="64" to="0" dur="4s" repeatCount="indefinite"/></path>
+<circle r="7" fill="#2ea043"><animateMotion dur="6s" repeatCount="indefinite" path="M760 250 C860 140 950 300 1060 170"/></circle>
+<text x="64" y="82" font-family="ui-monospace,Menlo,monospace" font-size="19" letter-spacing="4" fill="#2ea043">HELLO, I AM</text>
+<text x="60" y="158" font-family="Helvetica,Arial,sans-serif" font-size="72" font-weight="800" fill="#e6edf3">Ali Usman Tajik</text>
+<text x="64" y="205" font-family="Helvetica,Arial,sans-serif" font-size="27" fill="#9aa7b4">Software Engineer — Full-Stack · AI/ML · DevSecOps</text>
+<text x="64" y="252" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#9aa7b4">I build the product, measure the model, and harden the system it runs on.</text>
+<g font-family="ui-monospace,Menlo,monospace" font-size="16"><rect x="64" y="278" width="300" height="34" rx="17" fill="none" stroke="#2a3340"/><text x="86" y="300" fill="#e6edf3">● OPEN TO WORK</text><text x="390" y="300" fill="#9aa7b4">Mardan, Pakistan · COMSATS ’26</text></g>
+</svg>

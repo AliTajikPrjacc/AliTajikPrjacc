@@ -1,87 +1,163 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/masthead-light.svg">
-  <img src="assets/masthead-light.svg" alt="Ali Tajik. Full-stack, AI/ML, DevSecOps. I build the product, measure the model, and harden the system it runs on. Mardan, Pakistan, 2026." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v4-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v4-hero-light.svg">
+  <img src="assets/v4-hero-light.svg" alt="Ali Usman Tajik — Software Engineer, Full-Stack, AI/ML and DevSecOps. I build the product, measure the model, and harden the system it runs on. Open to work, Mardan, Pakistan, COMSATS 2026." width="100%">
 </picture>
 
-`SOFTWARE ENGINEER` — BS Software Engineering, COMSATS University Islamabad, Abbottabad Campus, 2022–2026. Freelance developer at The Paradigm Institute. DevSecOps Trainee at Inara Technologies.
+<div align="center">
 
-[Live work](https://www.theparadigminstituteofficial.com/) · [LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [aliktajik@gmail.com](mailto:aliktajik@gmail.com)
+**[🌐 Live work — The Paradigm Institute](https://www.theparadigminstituteofficial.com/)** · **[💼 LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa)** · **[✉️ aliktajik@gmail.com](mailto:aliktajik@gmail.com)**
 
----
+[Experience](#-experience) · [All projects](#-all-projects) · [Toolbox](#-toolbox) · [Education](#-education) · [Contact](#-contact)
 
-### Contents
+</div>
 
-| № | Section | Page |
-|---|---|---|
-| 01 | [Selected work](#01--selected-work) | eight repositories, three disciplines |
-| 02 | [Practice](#02--practice) | what I do, and where the evidence is |
-| 03 | [Index of tools](#03--index-of-tools) | the stack, without the badge wall |
-| 04 | [Colophon](#04--colophon) | how this page is made |
+> Every project below is clickable. Every number is measured — accomplished **[X]**, as measured by **[Y]**, by doing **[Z]**.
 
 ---
 
-## 01 — Selected work
+## 💼 Experience
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fig-freight-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/fig-freight-light.svg">
-  <img src="assets/fig-freight-light.svg" alt="Figure 1. Freight rate model: baseline mean absolute error 172.97 dollars reduced to 56.56 dollars, a 67 percent reduction, MAPE 2.51 percent, 12,000 predictions, measured on a chronological October holdout." width="100%">
-</picture>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**01.1 [Freight Rate Prediction](https://github.com/AliTajikPrjacc/spotter-freight-rate-ml)** — *Python, scikit-learn*
-Accomplished a 67% reduction in prediction error (MAE $172.97 → $56.56, MAPE 2.51%), as measured by a chronological January–September train / October holdout split, by tuning a HistGradientBoosting model and removing noise features on ablation evidence. The pipeline produced 12,000 validated predictions and a 31-day forward rate chart.
+### Freelance Software Developer
+**[The Paradigm Institute](https://www.theparadigminstituteofficial.com/)** · Jun 2026 – Present
 
-**01.2 [TrekPal](https://github.com/AliTajikPrjacc/TrekPal)** — *React, Flutter, Node.js, PostgreSQL* · team project, Hashim and Ali
-A travel ecosystem of six connected applications: four React portals, a Flutter app, an Express/TypeScript API gateway, a 20-model Prisma/PostgreSQL schema, Socket.io throughout.
+Built, deployed and maintain the institute's **live public website** and **student/admin portal** — student records, course management and academic administration, with the database layer behind them. Live in real use today.
 
-**01.3 [Secure Containerized Web App](https://github.com/AliTajikPrjacc/secure-containerized-web-app)** — *Docker, NGINX, Flask, Redis*
-A hardened three-service stack: fail-closed Docker secrets, network segmentation, `cap_drop: ALL`, read-only filesystems, resource limits, healthchecks on every service, Docker Scout image scans filed in the repository.
+`React` `Node.js` `PostgreSQL` `REST APIs`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fig-results-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/fig-results-light.svg">
-  <img src="assets/fig-results-light.svg" alt="Figure 2. Measured results: gesture recognition accuracy improved from 83 to 88 percent across 21 classes; phishing detection XGBoost accuracy 86.4 percent. Both on held-out test sets." width="100%">
-</picture>
+</td>
+<td width="50%" valign="top">
 
-| № | Project | Discipline | Result |
-|---|---|---|---|
-| 01.4 | [Real-Time Gesture Recognition](https://github.com/AliTajikPrjacc/RealTime-Gesture-Recognition-using-Mediapipe) | Computer vision | 83% → **88%**, 21 gestures, live webcam inference |
-| 01.5 | [Phishing Website Detection](https://github.com/AliTajikPrjacc/Phishing-Website-Detection-by-Machine-Learning-Techniques) | Security ML | XGBoost **86.4%**, 17 URL features, six models compared [^1] |
-| 01.6 | [Malware Detection](https://github.com/AliTajikPrjacc/Malware-Detection-ML-DL) | Security ML | Classical ML vs. CNN/transfer learning vs. LSTM/GRU on opcodes |
-| 01.7 | [NSL-KDD Intrusion Detection](https://github.com/AliTajikPrjacc/NSL-KDD-intrusion-detection) | Security ML | SMOTE-balanced pipeline, four classifiers, 5-fold cross-validation |
-| 01.8 | [Sign Language Recognition](https://github.com/AliTajikPrjacc/Real-Time-Sign-Language-Recognition) | Computer vision | ASL A–Z and 0–9, MediaPipe hand cropping, CNNs, smoothing |
+### DevSecOps Trainee
+**Inara Technologies, Islamabad** · Sep 2026 – Present
 
-[^1]: Adaptation of an open project; the original is credited in the repository.
+Linux administration, networking, Docker, Kubernetes, security hardening and Prometheus/Grafana monitoring — SSH hardening, NGINX/Apache, Wireshark/tcpdump, Compose and Kubernetes deployments, services, ConfigMaps and Secrets.
+
+`Linux` `Docker` `Kubernetes` `NGINX` `Grafana`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 02 — Practice
+## 🚀 All projects
 
-**Build.** React/TypeScript, Node.js/Express, PostgreSQL/Prisma. At [The Paradigm Institute](https://www.theparadigminstituteofficial.com/) I built, deployed and still maintain the public website and the student/admin portal behind it. It is live, and people use it.
+### 🤖 AI / Machine Learning
 
-**Predict.** Python, scikit-learn, PyTorch, TensorFlow/Keras, OpenCV/MediaPipe. Security ML and real-time computer vision. Where time matters, validation is chronological — a model that has seen the future has measured nothing.
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/AliTajikPrjacc/spotter-freight-rate-ml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4-freight-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v4-freight-light.svg"><img src="assets/v4-freight-light.svg" alt="Freight Rate Prediction — MAE 172.97 to 56.56 dollars, 67 percent error reduction, MAPE 2.51 percent, 12,000 validated predictions" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/AliTajikPrjacc/Phishing-Website-Detection-by-Machine-Learning-Techniques"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4-phishing-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v4-phishing-light.svg"><img src="assets/v4-phishing-light.svg" alt="Phishing Website Detection — XGBoost 86.4 percent accuracy, 17 features, six models compared" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/AliTajikPrjacc/Malware-Detection-ML-DL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4-malware-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v4-malware-light.svg"><img src="assets/v4-malware-light.svg" alt="Malware Detection — classical ML versus CNN and transfer learning versus LSTM GRU on opcode sequences" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/AliTajikPrjacc/NSL-KDD-intrusion-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4-nslkdd-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v4-nslkdd-light.svg"><img src="assets/v4-nslkdd-light.svg" alt="NSL-KDD Intrusion Detection — SMOTE-balanced pipeline, four classifiers, 5-fold cross-validation" width="100%"></picture></a></td>
+</tr>
+</table>
 
-**Secure.** DevSecOps Trainee at Inara Technologies: Linux, Docker, Kubernetes, NGINX, Prometheus/Grafana, hardening. The public container stack above is the evidence, not the claim.
+<details>
+<summary><b>How the freight model earned its number</b></summary>
 
-> Accomplished [X], as measured by [Y], by doing [Z]. Every number on this page follows that form, or it is not on this page.
+<br>
+
+Accomplished a **67% reduction in prediction error** (clean-October holdout MAE **$172.97 → $56.56**, MAPE **2.51%**), as measured by chronological Jan–Sep train / Oct holdout validation, by tuning a HistGradientBoosting log-target model and removing noise features (`market_index`, `quote_signal`) on ablation evidence. Data-quality work included excluding 669 rate-per-mile outliers from training only, handling 292 negative weights, and median imputation. The pipeline generated scorer-validated predictions for **12,000 loads** plus a 31-day forward rate chart.
+
+</details>
+
+### 🧑‍💻 Full-Stack & DevSecOps
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/AliTajikPrjacc/TrekPal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4-trekpal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v4-trekpal-light.svg"><img src="assets/v4-trekpal-light.svg" alt="TrekPal travel ecosystem, team project by Hashim and Ali — six connected applications, React portals, Flutter app, Express API gateway, Prisma PostgreSQL" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/AliTajikPrjacc/secure-containerized-web-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4-secure-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v4-secure-light.svg"><img src="assets/v4-secure-light.svg" alt="Secure Containerized Web App — NGINX, Flask, Redis, fail-closed Docker secrets, cap_drop, healthchecks, Docker Scout scans" width="100%"></picture></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>Inside TrekPal and the secure stack</b></summary>
+
+<br>
+
+**TrekPal** (team project — Hashim and Ali) is a travel ecosystem of six interconnected applications: a traveller mobile app and web portals for admins, travel agencies, hotel managers and vehicle providers, for bidding, booking and trip management. An npm-workspaces monorepo with a shared UI library and a central Express API gateway handling REST and WebSocket communication, over a 20-model Prisma/PostgreSQL schema.
+
+**Secure Containerized Web App** is a hardened NGINX + Flask/Gunicorn + authenticated Redis stack: fail-closed Docker secrets, frontend/backend network segmentation with an internal backend, `cap_drop: ALL`, no-new-privileges, non-root execution, read-only filesystems, resource limits, healthchecks on all three services, and Docker Scout vulnerability scans filed in the repo.
+
+</details>
+
+### 👁️ Computer Vision
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/AliTajikPrjacc/RealTime-Gesture-Recognition-using-Mediapipe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4-gesture-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v4-gesture-light.svg"><img src="assets/v4-gesture-light.svg" alt="Real-Time Gesture Recognition — 83 to 88 percent test accuracy, 21 gestures, live webcam inference" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/AliTajikPrjacc/Real-Time-Sign-Language-Recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4-asl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v4-asl-light.svg"><img src="assets/v4-asl-light.svg" alt="Sign Language Recognition — ASL A to Z and 0 to 9, MediaPipe hand cropping, CNNs, prediction smoothing" width="100%"></picture></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>Computer vision details</b></summary>
+
+<br>
+
+**Gesture recognition:** accomplished an improvement from **83% to 88% test accuracy** across 21 gestures, as measured on held-out test data, by fine-tuning a MediaPipe landmark model — with a real-time webcam demo.
+
+**Sign language recognition:** real-time ASL alphabet (A–Z) and digit (0–9) classification combining MediaPipe hand-landmark cropping with TensorFlow/Keras CNNs and prediction smoothing for stable live output.
+
+</details>
 
 ---
 
-## 03 — Index of tools
+## 🧰 Toolbox
 
-| | |
-|---|---|
-| **Build** | Python · TypeScript · JavaScript · React · Node.js · Express · Flask · FastAPI · Django · Flutter · PostgreSQL · Prisma · Supabase · Socket.io |
-| **Predict** | scikit-learn · PyTorch · TensorFlow/Keras · XGBoost · Pandas · NumPy · OpenCV · MediaPipe |
-| **Secure & operate** | Linux · Docker · Docker Compose · Kubernetes · NGINX · Prometheus · Grafana · Bash · Git |
+<details open>
+<summary><b>Build — full-stack</b></summary>
+
+<br>
+
+`Python` `TypeScript` `JavaScript` `React` `Node.js` `Express` `Flask` `FastAPI` `Django` `Flutter` `PostgreSQL` `Prisma` `Supabase` `Socket.io` `REST APIs` `Redux` `React Query`
+
+</details>
+
+<details>
+<summary><b>Predict — AI/ML & computer vision</b></summary>
+
+<br>
+
+`scikit-learn` `PyTorch` `TensorFlow/Keras` `XGBoost` `Pandas` `NumPy` `OpenCV` `MediaPipe` `HistGradientBoosting` `SMOTE` `model evaluation`
+
+</details>
+
+<details>
+<summary><b>Secure & operate — DevSecOps</b></summary>
+
+<br>
+
+`Linux` `Docker` `Docker Compose` `Kubernetes` `NGINX` `Prometheus` `Grafana` `Bash` `SSH hardening` `iptables / ufw` `Wireshark` `tcpdump` `Git` `GitHub Actions`
+
+</details>
+
+CI runs on every project repository above.
 
 ---
 
-## 04 — Colophon
+## 🎓 Education
 
-Set in Helvetica and Courier. Two colours: ink and signal red, on paper or near-black depending on your theme. Figures are drawn from the repositories they describe and committed as SVG — no stats services, no badge walls, nothing that breaks when a third party goes down. CI runs on every project repository.
+**BS Software Engineering** — COMSATS University Islamabad, Abbottabad Campus · 2022–2026 · CGPA **3.21/4.00**
 
-`OPEN TO JUNIOR FULL-STACK, AI/ML AND DEVOPS ROLES`
+Beyond the classroom: Communication Day event organizing team (invited 50+ schools across Abbottabad) and Industrial Experts on Campus invitation team lead.
 
-[aliktajik@gmail.com](mailto:aliktajik@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [Live work](https://www.theparadigminstituteofficial.com/) · Mardan, Pakistan
+---
+
+## 📬 Contact
+
+<div align="center">
+
+**Open to junior full-stack, AI/ML and DevOps roles.**
+
+[🌐 Live work](https://www.theparadigminstituteofficial.com/) · [💼 LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [✉️ aliktajik@gmail.com](mailto:aliktajik@gmail.com) · Mardan, Pakistan
+
+</div>
