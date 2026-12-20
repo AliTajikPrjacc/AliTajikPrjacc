@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='580' height='320' viewBox='0 0 580 320' role='img'>
+<style>.ink{fill:#F2F2ED;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.mut{fill:#A7A9B0;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.mono{fill:#A7A9B0;font-family='SF Mono',Consolas,Menlo,monospace}.acc{fill:#7AA2FF;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.ln{stroke:#F2F2ED;stroke-opacity:.16;fill:none}.accln{stroke:#7AA2FF;fill:none}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.r1{animation:rise .8s .1s both}.r2{animation:rise .8s .35s both}.r3{animation:rise .8s .6s both}.r4{animation:rise .8s .85s both}
+.draw{stroke-dasharray:900;animation:draw 2.6s ease both}.pulse{animation:pulse 1.8s infinite}.drift{animation:drift 5s ease-in-out infinite}</style>
+<rect width='580' height='320' fill='#0E0F12'/>
+<rect x='0.5' y='0.5' width='579' height='319' class='ln'/>
+
+<text x='32' y='52' font-size='25' font-weight='700' class='ink'>Secure Containerized Web App</text>
+<text x='32' y='82' font-size='15' class='mut'>NGINX — Flask/Gunicorn — authenticated Redis</text>
+<line x1='32' y1='102' x2='548' y2='102' class='ln'/>
+<text x='48' y='140' font-size='15' class='mono'>$ docker compose up</text><text x='48' y='170' font-size='15' class='mono'>nginx     healthy</text><text x='48' y='200' font-size='15' class='mono'>flask     healthy  (non-root, read-only)</text><text x='48' y='230' font-size='15' class='mono'>redis     healthy  (auth, internal net)</text><text x='48' y='260' font-size='15' class='mono'>secrets   fail-closed</text><circle cx='500' cy='150' r='34' fill='none' stroke='#7AA2FF'/><circle cx='500' cy='150' r='4' fill='#7AA2FF' class='pulse'/><line x1='500' y1='150' x2='522' y2='132' class='accln'/>
+<line x1='32' y1='262' x2='548' y2='262' class='ln'/>
+<text x='32' y='292' font-size='16' class='ink'>Fail-closed secrets, cap_drop, healthchecks, Scout scans</text>
+<text x='548' y='292' font-size='14' text-anchor='end' class='mono'>REPO</text></svg>

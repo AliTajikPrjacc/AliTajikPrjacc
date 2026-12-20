@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='380' viewBox='0 0 760 380' role='img'>
+<style>.ink{fill:#17181C;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.mut{fill:#5C5F66;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.mono{fill:#5C5F66;font-family='SF Mono',Consolas,Menlo,monospace}.acc{fill:#1D4ED8;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.ln{stroke:#17181C;stroke-opacity:.16;fill:none}.accln{stroke:#1D4ED8;fill:none}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.r1{animation:rise .8s .1s both}.r2{animation:rise .8s .35s both}.r3{animation:rise .8s .6s both}.r4{animation:rise .8s .85s both}
+.draw{stroke-dasharray:900;animation:draw 2.6s ease both}.pulse{animation:pulse 1.8s infinite}.drift{animation:drift 5s ease-in-out infinite}</style>
+<rect width='760' height='380' fill='#FAFAF7'/>
+<rect x='0.5' y='0.5' width='759' height='379' class='ln'/>
+
+<text x='36' y='54' font-size='27' font-weight='700' class='ink'>Freight Rate Prediction</text>
+<text x='36' y='84' font-size='15' class='mut'>Python — scikit-learn — HistGradientBoosting, log target</text>
+<line x1='36' y1='104' x2='724' y2='104' class='ln'/>
+<line x1='90' y1='310' x2='700' y2='310' class='ln'/>
+<rect x='150' y='111' width='110' height='199' fill='none' stroke='#17181C' stroke-opacity='.45'/>
+<rect x='380' y='245' width='110' height='65' fill='#1D4ED8'/>
+<text x='205' y='96' font-size='17' text-anchor='middle' class='mut'>$172.97</text>
+<text x='435' y='230' font-size='20' font-weight='700' text-anchor='middle' class='acc'>$56.56</text>
+<text x='205' y='338' font-size='14' text-anchor='middle' class='mono'>BASELINE MAE</text>
+<text x='435' y='338' font-size='14' text-anchor='middle' class='mono'>MODEL MAE</text>
+<path d='M260 130 C 310 130, 330 245, 380 262' class='accln draw' stroke-width='1.6'/>
+<circle r='4.5' fill='#1D4ED8'><animateMotion dur='4s' repeatCount='indefinite' path='M260 130 C 310 130, 330 245, 380 262'/></circle>
+<text x='560' y='170' font-size='44' font-weight='700' class='ink'>-67%</text>
+<text x='560' y='200' font-size='15' class='mut'>error reduction</text>
+<text x='560' y='232' font-size='15' class='mut'>MAPE 2.51%</text>
+<text x='560' y='258' font-size='15' class='mut'>12,000 predictions</text></svg>

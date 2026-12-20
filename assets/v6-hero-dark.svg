@@ -1,0 +1,26 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='420' viewBox='0 0 1200 420' role='img'>
+<style>.ink{fill:#F2F2ED;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.mut{fill:#A7A9B0;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.mono{fill:#A7A9B0;font-family='SF Mono',Consolas,Menlo,monospace}.acc{fill:#7AA2FF;font-family='Helvetica Neue',Helvetica,Arial,sans-serif}.ln{stroke:#F2F2ED;stroke-opacity:.16;fill:none}.accln{stroke:#7AA2FF;fill:none}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.r1{animation:rise .8s .1s both}.r2{animation:rise .8s .35s both}.r3{animation:rise .8s .6s both}.r4{animation:rise .8s .85s both}
+.draw{stroke-dasharray:900;animation:draw 2.6s ease both}.pulse{animation:pulse 1.8s infinite}.drift{animation:drift 5s ease-in-out infinite}</style>
+<rect width='1200' height='420' fill='#0E0F12'/>
+<rect x='0.5' y='0.5' width='1199' height='419' class='ln'/>
+
+<line x1='780' y1='40' x2='780' y2='380' class='ln'/><line x1='856' y1='40' x2='856' y2='380' class='ln'/><line x1='932' y1='40' x2='932' y2='380' class='ln'/><line x1='1008' y1='40' x2='1008' y2='380' class='ln'/><line x1='1084' y1='40' x2='1084' y2='380' class='ln'/><line x1='1160' y1='40' x2='1160' y2='380' class='ln'/>
+<line x1='48' y1='64' x2='1152' y2='64' class='ln'/><line x1='48' y1='356' x2='1152' y2='356' class='ln'/>
+<g class='r1'><circle cx='56' cy='44' r='5' fill='#7AA2FF' class='pulse'/><text x='72' y='50' font-size='15' class='mono'>OPEN TO WORK</text>
+<text x='1152' y='50' font-size='15' text-anchor='end' class='mono'>MARDAN, PK — COMSATS 2026</text></g>
+<g class='r2'><text x='48' y='158' font-size='76' font-weight='700' letter-spacing='-2' class='ink'>Ali Usman Tajik</text></g>
+<g class='r3'><text x='50' y='204' font-size='27' class='ink'>I build the product, measure the model,</text>
+<text x='50' y='240' font-size='27' class='ink'>and harden the system it runs on.</text></g>
+<g class='r4'><text x='50' y='292' font-size='17' class='mut'>Full-stack engineer</text><text x='50' y='318' font-size='17' class='mut'>AI/ML — security and computer vision</text>
+<text x='50' y='344' font-size='17' class='mut'>DevSecOps — Linux, Docker, Kubernetes</text></g>
+<path d='M820 300 C 880 190, 960 300, 1040 250 S 1110 170, 1130 130' class='accln draw' stroke-width='1.6'/>
+<path d='M820 300 L930 210 L1040 250 L1130 130' class='ln' stroke-dasharray='3 6'/>
+<circle cx='820' cy='300' r='4' fill='#0E0F12' stroke='#7AA2FF'/><circle cx='820' cy='300' r='1.6' fill='#7AA2FF'/><circle cx='930' cy='210' r='4' fill='#0E0F12' stroke='#7AA2FF'/><circle cx='930' cy='210' r='1.6' fill='#7AA2FF'/><circle cx='1040' cy='250' r='4' fill='#0E0F12' stroke='#7AA2FF'/><circle cx='1040' cy='250' r='1.6' fill='#7AA2FF'/><circle cx='1130' cy='130' r='4' fill='#0E0F12' stroke='#7AA2FF'/><circle cx='1130' cy='130' r='1.6' fill='#7AA2FF'/>
+<circle r='5' fill='#7AA2FF'><animateMotion dur='6s' repeatCount='indefinite' path='M820 300 C 880 190, 960 300, 1040 250 S 1110 170, 1130 130'/></circle>
+<g class='drift'><text x='820' y='336' font-size='14' class='mono'>ship</text><text x='918' y='192' font-size='14' class='mono'>measure</text><text x='1096' y='112' font-size='14' class='mono'>harden</text></g>
+<text x='48' y='392' font-size='15' class='mono'>8 PROJECTS — 1 LIVE PLATFORM — EVERY NUMBER MEASURED</text></svg>
