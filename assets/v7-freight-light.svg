@@ -14,14 +14,14 @@
 <text x='36' y='84' font-size='15' class='mut'>Python — scikit-learn — HistGradientBoosting, log target</text>
 <line x1='36' y1='104' x2='724' y2='104' class='ln'/>
 <line x1='90' y1='310' x2='700' y2='310' class='ln'/>
-<rect x='150' y='111' width='110' height='199' fill='none' stroke='#17181C' stroke-opacity='.45'/>
+<rect x='150' y='132' width='110' height='178' fill='none' stroke='#17181C' stroke-opacity='.45'/>
 <rect x='380' y='245' width='110' height='65' fill='#1D4ED8'/>
-<text x='205' y='96' font-size='17' text-anchor='middle' class='mut'>$172.97</text>
+<text x='205' y='122' font-size='17' text-anchor='middle' class='mut'>$172.97</text>
 <text x='435' y='230' font-size='20' font-weight='700' text-anchor='middle' class='acc'>$56.56</text>
 <text x='205' y='338' font-size='14' text-anchor='middle' class='mono'>BASELINE MAE</text>
 <text x='435' y='338' font-size='14' text-anchor='middle' class='mono'>MODEL MAE</text>
-<path d='M260 130 C 310 130, 330 245, 380 262' class='accln draw' stroke-width='1.6'/>
-<circle r='4.5' fill='#1D4ED8'><animateMotion dur='4s' repeatCount='indefinite' path='M260 130 C 310 130, 330 245, 380 262'/></circle>
+<path d='M260 150 C 310 150, 330 245, 380 262' class='accln draw' stroke-width='1.6'/>
+<circle r='4.5' fill='#1D4ED8'><animateMotion dur='4s' repeatCount='indefinite' path='M260 150 C 310 150, 330 245, 380 262'/></circle>
 <text x='560' y='170' font-size='44' font-weight='700' class='ink'>-67%</text>
 <text x='560' y='200' font-size='15' class='mut'>error reduction</text>
 <text x='560' y='232' font-size='15' class='mut'>MAPE 2.51%</text>

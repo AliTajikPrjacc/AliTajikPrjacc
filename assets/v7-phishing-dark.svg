@@ -13,7 +13,7 @@
 <text x='32' y='52' font-size='25' font-weight='700' class='ink'>Phishing Website Detection</text>
 <text x='32' y='82' font-size='15' class='mut'>17 URL features — six models compared</text>
 <line x1='32' y1='102' x2='548' y2='102' class='ln'/>
-<text x='48' y='150' font-size='15' class='mono'>https://example-login-verify.test</text><line x1='48' y1='175' x2='468' y2='175' class='ln'/><line x1='48' y1='197' x2='348' y2='197' class='ln'/><line x1='48' y1='219' x2='508' y2='219' class='ln'/><line x1='48' y1='241' x2='288' y2='241' class='ln'/><text x='430' y='235' font-size='42' font-weight='700' class='acc'>86.4%</text>
+<text x='48' y='150' font-size='15' class='mono'>https://example-login-verify.test</text><line x1='48' y1='175' x2='388' y2='175' class='ln'/><line x1='48' y1='197' x2='308' y2='197' class='ln'/><line x1='48' y1='219' x2='388' y2='219' class='ln'/><line x1='48' y1='241' x2='268' y2='241' class='ln'/><text x='430' y='235' font-size='42' font-weight='700' class='acc'>86.4%</text>
 <line x1='32' y1='262' x2='548' y2='262' class='ln'/>
 <text x='32' y='292' font-size='16' class='ink'>XGBoost best: 86.4% held-out accuracy</text>
 <text x='548' y='292' font-size='14' text-anchor='end' class='mono'>REPO</text></svg>

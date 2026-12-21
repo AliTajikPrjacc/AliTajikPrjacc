@@ -13,7 +13,7 @@
 <text x='32' y='52' font-size='25' font-weight='700' class='ink'>Secure Containerized Web App</text>
 <text x='32' y='82' font-size='15' class='mut'>NGINX — Flask/Gunicorn — authenticated Redis</text>
 <line x1='32' y1='102' x2='548' y2='102' class='ln'/>
-<text x='48' y='140' font-size='15' class='mono'>$ docker compose up</text><text x='48' y='170' font-size='15' class='mono'>nginx     healthy</text><text x='48' y='200' font-size='15' class='mono'>flask     healthy  (non-root, read-only)</text><text x='48' y='230' font-size='15' class='mono'>redis     healthy  (auth, internal net)</text><text x='48' y='260' font-size='15' class='mono'>secrets   fail-closed</text><circle cx='500' cy='150' r='34' fill='none' stroke='#1D4ED8'/><circle cx='500' cy='150' r='4' fill='#1D4ED8' class='pulse'/><line x1='500' y1='150' x2='522' y2='132' class='accln'/>
+<text x='48' y='136' font-size='15' class='mono'>$ docker compose up</text><text x='48' y='164' font-size='15' class='mono'>nginx     healthy</text><text x='48' y='192' font-size='15' class='mono'>flask     healthy  (non-root, read-only)</text><text x='48' y='220' font-size='15' class='mono'>redis     healthy  (auth, internal net)</text><text x='48' y='248' font-size='15' class='mono'>secrets   fail-closed</text><circle cx='500' cy='150' r='34' fill='none' stroke='#1D4ED8'/><circle cx='500' cy='150' r='4' fill='#1D4ED8' class='pulse'/><line x1='500' y1='150' x2='522' y2='132' class='accln'/>
 <line x1='32' y1='262' x2='548' y2='262' class='ln'/>
 <text x='32' y='292' font-size='16' class='ink'>Fail-closed secrets, cap_drop, healthchecks, Scout scans</text>
 <text x='548' y='292' font-size='14' text-anchor='end' class='mono'>REPO</text></svg>
